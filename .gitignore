@@ -1,0 +1,34 @@
+# Environment variables
+.env
+
+# Virtual environment
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Django files
+db.sqlite3
+media/
+staticfiles/
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Uploaded candidate resumes
+candidate_resumes/
+resumes/
+
+# Local testing resume
+sample_resume.pdf
+
+# Temporary testing files
+ai_features/test_analyzer.py
+ai_features/test_pdf.py
+test_embeddings.py
